@@ -9,11 +9,10 @@ name: "base"
 channels:
   - conda-forge
 dependencies:
-  - matplotlib=3.10.0
-  - netcdf4=1.7.2
-  - numpy=2.2.4
-  - pandas=2.2.3
-  - python=3.10.16
-  - seaborn=0.13.2
-  - xarray=2024.11.0
+  - matplotlib
+  - netcdf4
+  - numpy
+  - pandas
+  - seaborn
+  - xarray
 prefix: "/opt/conda"
