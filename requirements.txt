@@ -3,4 +3,5 @@ netcdf4
 numpy
 pandas
 seaborn
+dask
 xarray
